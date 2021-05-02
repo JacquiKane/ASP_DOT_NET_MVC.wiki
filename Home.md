@@ -116,7 +116,7 @@ Take the MVC 5 Controller Empty option.
     <li>You should also glance at the Views folder and see that there is a new folder called 
 </ol>
 BooksRecommender
-<li> Check the Views folder, you should see a new folder called BBPlaya, currently empty.
+<li> Check the Views folder, you should see a new folder called Books, currently empty.
 <li> Now run the app and type in BooksRecommender after the stuff in the URL – it should result in 
 Server Error!!
 <li> Why? Because there is no user interface part, no view!
