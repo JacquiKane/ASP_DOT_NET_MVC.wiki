@@ -113,11 +113,12 @@ Do you know the name of any landing page?) and take the empty template
 <p>
  @Html.ActionLink("Create New", "Create")
 - </p>
- Now what happens when we go to the Create page? Not found!Intro Tutorial Set – ASP.NET MVC
+ Now what happens when we go to the Create page? Not found!
 - We have to modify this by adding a new view and a controller for that view, just as was required 
 for the Index view (home view, landing page)
 - Ok, now let’s add some additional actions to take on the items in the list of Books
-- <h2>Books</h2>
+<pre>
+<h2>Books</h2>
 <table>
  <thead>@Html.DisplayNameFor(model => model.Title)</thead>
  <thead>@Html.DisplayNameFor(model => model.Author)</thead>
@@ -143,6 +144,7 @@ for the Index view (home view, landing page)
  </tr>
  }
  </table>
+</pre>
 - Now when we run this we get a null pointer exception because the list of Books is not there yet
 - We need to modify the controller to return a list of Book objects.
 - Add an attribute above the Index method, and pass this into the View for Index
