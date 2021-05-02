@@ -129,6 +129,6 @@
             <td>Returns object made from HttpNotFound class, which means no access possible to this route</td>
         </tr>
       
-    </table>
+
 </body>
 </html>
