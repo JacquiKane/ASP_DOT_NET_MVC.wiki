@@ -34,7 +34,7 @@ couple of simple changes
        o Run the project and see the changes
 - Change the application name in Views\Shared\_Layout.cshtml. Look for Application name, and 
 change this to Books Recommender. Run the project again and see the change in the top left 
-corner.Intro Tutorial Set – ASP.NET MVC
+corner.
 Cosmetics Over! Now for the real stuff! BTW, next class, we add a couple of images and jazz this up…
 
 # Task #2: Setup the model, to map to the database … everyone knows you have to have a database
@@ -76,7 +76,7 @@ namespace BooksRecommender.Models
 deliver the objects (the books)
 - Find a file called web.config at the end of solution explorer. Open this and look 
 for a string DefaultConnection
- <connectionStrings>Intro Tutorial Set – ASP.NET MVC
+ <connectionStrings>
  <add name="DefaultConnection" connectionString="Data 
 Source=(LocalDb)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\aspnet-BookRecommender20210427071119.mdf;Initial Catalog=aspnet-BookRecommender-20210427071119;Integrated 
 Security=True"
@@ -165,7 +165,7 @@ for the Index view (home view, landing page)
 You may have to bring in the BooksRecommenderDbContext, use Alt & Enter or Ctrl and dot and choose 
 the appropriate Using. What does Using do?
 
-- Now run the project again and this time there should not be a problem.Intro Tutorial Set – ASP.NET MVC
+- Now run the project again and this time there should not be a problem.
 
 # Task #4 : The Create View & Controller
 
@@ -211,7 +211,7 @@ Now we want to save the content when an item is added, so we need a POST request
  return View();
  }
 </pre>
-- Run the project, go to Create and add a book recommendationIntro Tutorial Set – ASP.NET MVC
+- Run the project, go to Create and add a book recommendation
 
 # Task #5: Buttons and Links!
 - Let’s make the buttons on the landing page go to parts of the application
@@ -262,7 +262,7 @@ one for Get the other for POST.
  // Get here
  public ActionResult Edit(int? id)
  {
- if (id == null)Intro Tutorial Set – ASP.NET MVC
+ if (id == null)
  {
  return new HttpStatusCodeResult(HttpStatusCode.BadRequest);
  }
@@ -310,7 +310,7 @@ Add a delete View, and a Get and a POST method for delete in the controller.
  [ValidateAntiForgeryToken]
  public ActionResult Delete(int id)
  {
- Book book = _db.Books.Find(id);Intro Tutorial Set – ASP.NET MVC
+ Book book = _db.Books.Find(id);
  if (book == null)
  {
  return HttpNotFound();
