@@ -36,8 +36,8 @@ couple of simple changes
 change this to Books Recommender. Run the project again and see the change in the top left 
 corner.Intro Tutorial Set – ASP.NET MVC
 Cosmetics Over! Now for the real stuff! BTW, next class, we add a couple of images and jazz this up…
-Task #2: Setup the model, to map to the database … everyone knows you have to have a 
-database
+
+# Task #2: Setup the model, to map to the database … everyone knows you have to have a database
 - Now right click on the Models folder(it’s empy initially) and choose add class
 - Call it Book.cs (what does cs stand for?)
 - Add attributes to the Book class, using prop tab tab(try it, it’s a shortcut) and then changing to 
@@ -214,21 +214,27 @@ Now we want to save the content when an item is added, so we need a POST request
 <p><a href="https://asp.net" class="btn btn-primary btn-lg">Learn more &raquo;</a></p>
 </pre>
 With
-<p>&lt;a class="btn btn-default"
- @Html.ActionLink("See The Books", "Index", "BooksRecommender")&gt;&raquo;&lt;/a&gt;</p>
+<pre>
+<p><a class="btn btn-default"
+ @Html.ActionLink("See The Books", "Index", "BooksRecommender")&gt;&raquo;</a></p>
+</pre>
 - Now make the ‘Learn More’ in the first column redirect to the Create View
 - Swap out 
+<pre>
 <a class="btn btn-default"
 - href="https://go.microsoft.com/fwlink/?LinkId=301865">Learn more 
 &raquo;</a></p>
+</pre>
 and replace with 
+<pre>
 <a class="btn btn-default"
               @Html.ActionLink("See The Books", "Index", "BooksRecommender")>&raquo;</a>
-
+</pre>
 # Task #6 : Over To You! Finish Off The Details, Edit and Delete
 
 Add a view for details, by choosing the Model
 Add controllers for details:
+<pre>
  // Get only here
  public ActionResult Details(int? id)
  {
@@ -300,10 +306,13 @@ Add a delete View, and a Get and a POST method for delete in the controller.
  _db.SaveChanges();
  return RedirectToAction("Index");
  }
-Congratulations!
+</pre>
 
 
+Congratulations on building your ASP.NET MVC Solution!
 
+
+Note:
 For button links:
  <p><a class="btn btn-default" @Html.ActionLink("The text", "Index", "The name of 
 the controller")>&raquo;</a></p>
@@ -312,5 +321,3 @@ the controller")>&raquo;</a></p>
  "Index", "Name of the controller",
 null,
 new { @class = "btn btn-primary btn-large" })
-Now will have you add the view and change the controller to add the delete and the edit.
-Vocabular
