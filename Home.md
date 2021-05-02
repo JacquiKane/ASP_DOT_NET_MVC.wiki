@@ -62,9 +62,11 @@ public class Book
     <li> Make sure there is an attribute int ID, and make sure it’s spelt ID. (Cos otherwise the DB powers will bite later on)
     <li> Can you guess what set and get do?
 
-- Now add the database context. Ok, you can cheat for this one.
+<li> Now add the database context. Ok, you can cheat for this one.
+<pre>
  public class BooksRecommenderDbContext : DbContext {
  }
+</pre>
     <li> The DbContext bit may have a red squiggly underneath, which you can fix with Visual Studio’s help – use alt and enter, or ctrl and dot, and select 
 the alt and enter, or ctrl and dot, and select the ‘Install Entity 
 Framework’ or ‘Using entity framework’, whichever comes up. 
