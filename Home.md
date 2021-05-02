@@ -181,19 +181,23 @@ when you open this up?
 - What’s Html.EditorFor
 - Go the controller, BooksRecommenderController.cs, and add a new method that returns the 
 View for Create.
+<pre>
 // GET: Restaurant/Create
  public ActionResult Create()
  {
  return View();
  }
+</pre>
 - How do we get the stuff entered to be added as a database entry? We do a POST, with the data. 
 What’s a POST?
-
+<pre>
  public ActionResult Create()
  {
  return View();
  }
+</pre>
 Now we want to save the content when an item is added, so we need a POST request
+<pre>
 [HttpPost]
  [ValidateAntiForgeryToken]
  public ActionResult Create(Book book) {
@@ -204,6 +208,7 @@ Now we want to save the content when an item is added, so we need a POST request
  }
  return View();
  }
+</pre>
 - Run the project, go to Create and add a book recommendationIntro Tutorial Set – ASP.NET MVC
 
 # Task #5: Buttons and Links!
@@ -248,8 +253,10 @@ Add controllers for details:
  }
  return View(book);
  }
+</pre>
 Add a view for Edit by choosing the model, and this time we need 2 controller methods, 
 one for Get the other for POST.
+<pre>
  // Get here
  public ActionResult Edit(int? id)
  {
@@ -264,6 +271,8 @@ one for Get the other for POST.
  }
  return View(book);
  }
+</pre>
+<pre>
  // Post here
  [HttpPost]
  [ValidateAntiForgeryToken]
@@ -277,7 +286,9 @@ one for Get the other for POST.
  }
  return View(book);
  }
+</pre>
 Add a delete View, and a Get and a POST method for delete in the controller.
+<pre>
 // Get here
  public ActionResult Delete(int? id)
  {
