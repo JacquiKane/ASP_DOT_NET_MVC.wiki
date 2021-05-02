@@ -237,7 +237,7 @@ Now we want to save the content when an item is added, so we need a POST request
 </ol>
 
 # Task #5: Buttons and Links!
-<ol>
+<ul>
 <li> Let’s make the buttons on the landing page go to parts of the application
 <li> Open the index.cshtml in the Home Views folder.
 <li> We want the button in the jumbotron to go to the home view for the books, so replace this:
@@ -261,9 +261,9 @@ and replace with
 &lt;a class="btn btn-default"
               @Html.ActionLink("See The Books", "Index", "BooksRecommender")&gt;&raquo;&lt;/a&gt;
 </pre>
-</ol>
+</ul>
 # Task #6 : Over To You! Finish Off The Details, Edit and Delete
-<ol>
+<ul>
 <li>Add a view for details, by choosing the Model
 <li>Add controllers for details:
 <pre>
@@ -281,7 +281,7 @@ and replace with
  return View(book);
  }
 </pre>
-Add a view for Edit by choosing the model, and this time we need 2 controller methods, 
+<li>Add a view for Edit by choosing the model, and this time we need 2 controller methods, 
 one for Get the other for POST.
 <pre>
  // Get here
@@ -345,7 +345,7 @@ one for Get the other for POST.
  return RedirectToAction("Index");
  }
 </pre>
-
+</ul>
 
 Congratulations on building your ASP.NET MVC Solution!
 
