@@ -216,24 +216,24 @@ Now we want to save the content when an item is added, so we need a POST request
 - Open the index.cshtml in the Home Views folder.
 - We want the button in the jumbotron to go to the home view for the books, so replace this:
 <pre>
-<p><a href="https://asp.net" class="btn btn-primary btn-lg">Learn more &raquo;</a></p>
+&lt;a href="https://asp.net" class="btn btn-primary btn-lg"&gt;Learn more &raquo;&lt;/a&gt;
 </pre>
 With
 <pre>
-<p><a class="btn btn-default"
- @Html.ActionLink("See The Books", "Index", "BooksRecommender")&gt;&raquo;</a></p>
+&lt;a class="btn btn-default"
+ @Html.ActionLink("See The Books", "Index", "BooksRecommender")&gt;&raquo;&lt;/a&gt;
 </pre>
 - Now make the ‘Learn More’ in the first column redirect to the Create View
 - Swap out 
 <pre>
-<a class="btn btn-default"
-- href="https://go.microsoft.com/fwlink/?LinkId=301865">Learn more 
-&raquo;</a></p>
+&lt;a class="btn btn-default"
+- href="https://go.microsoft.com/fwlink/?LinkId=301865"&gt;Learn more 
+&raquo;&lt;/a&gt;</p>
 </pre>
 and replace with 
 <pre>
-<a class="btn btn-default"
-              @Html.ActionLink("See The Books", "Index", "BooksRecommender")>&raquo;</a>
+&lt;a class="btn btn-default"
+              @Html.ActionLink("See The Books", "Index", "BooksRecommender")&gt;&raquo;&lt;/a&gt;
 </pre>
 # Task #6 : Over To You! Finish Off The Details, Edit and Delete
 
