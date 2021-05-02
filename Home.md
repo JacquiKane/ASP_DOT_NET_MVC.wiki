@@ -106,8 +106,8 @@ Server Error!!
 Do you know the name of any landing page?) and take the empty template
 - Now run the app again and this time after you add BooksRecommender, you should see a view
 - Now let’s add the details for all Books objects
-▪ We use some Razor syntax to bring in the type of data
-▪ @model IEnumerable<BooksRecommender.Models.Book>
+ We use some Razor syntax to bring in the type of data
+ @model IEnumerable<BooksRecommender.Models.Book>
 - Add a link to create Book objects. Can you guess what an ActionLink is?
 - Run the project and click the Create link
 <p>
@@ -118,32 +118,32 @@ Do you know the name of any landing page?) and take the empty template
 for the Index view (home view, landing page)
 - Ok, now let’s add some additional actions to take on the items in the list of Books
 <pre>
-<h2>Books</h2>
-<table>
- <thead>@Html.DisplayNameFor(model => model.Title)</thead>
- <thead>@Html.DisplayNameFor(model => model.Author)</thead>
- <thead>@Html.DisplayNameFor(model=>model.Description)</thead>
+&lt;h2&gt;Books&lt;/h2&gt;
+&lt;table&gt;
+ &lt;thead&gt;@Html.DisplayNameFor(model => model.Title)&lt;/thead&gt;
+ &lt;thead&gt;@Html.DisplayNameFor(model => model.Author)&lt;/thead&gt;
+ &lt;thead&gt;@Html.DisplayNameFor(model=>model.Description)&lt;/thead&gt;
  @foreach (var item in Model)
  {
- <tr>
- <td>
+ &lt;tr&gt;
+ &lt;td&gt;
  @Html.DisplayFor(modelItem => item.Title)
- </td>
- <td>
+ &lt;/td&gt;
+ &lt;td&gt;
  @Html.DisplayFor(modelItem => item.Author)
- </td>
- <td>
+ &lt;/td&gt;
+ &lt;td&gt;
  @Html.DisplayFor(modelItem => item.Description)
- </td>
+ &lt;/td&gt;
  <td>
  @Html.ActionLink("Edit", "Edit", new { id = item.ID }) |
  @Html.ActionLink("Details", "Details", new { id = item.ID }) |
  @Html.ActionLink("Delete", "Delete", new { id = item.ID }) |
- </td>
+ &lt;/td&gt;
  
- </tr>
+ &lt;/tr&gt;
  }
- </table>
+ &lt;/table&gt;
 </pre>
 - Now when we run this we get a null pointer exception because the list of Books is not there yet
 - We need to modify the controller to return a list of Book objects.
