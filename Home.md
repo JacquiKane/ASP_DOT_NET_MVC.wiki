@@ -7,7 +7,7 @@ you will have a level of familiarity with the concepts and the vocabulary, and y
 project you create. As always, practice builds confidence and makes your coding more fluid.
 
 # Task #1 : See what the Framework looks like and know you can change it
-<ol>
+<ul>
 <li> Open Visual Studio Code
 <li> Create a new project
 <li> Select the ASP.NET Web Application (.NET framework)
@@ -36,7 +36,7 @@ couple of simple changes
        <li> Find the method called About, that returns an ActionResult – notice what’s in here? Change the Message to “Book Recommender”.
        <li> Expand the Shared folder and open the _Layout.cshtml file. See what’s in the <footer> tag ? Change this to “@DateTime.Now.Year Edition BookRecommender.
        <li> Run the project and see the changes
-</ol>
+
 <li> Change the application name in Views\Shared\_Layout.cshtml. Look for Application name, and 
 change this to Books Recommender. Run the project again and see the change in the top left 
 corner.
