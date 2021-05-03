@@ -27,7 +27,7 @@ authentication, and then click Create
 couple of simple changes
 <li> Run the project again, this times you should see the changes.
 <li> Click the About tab. Not very Book Recommender’ish. 
-<ol>
+<ul>
        <li> Open About.cshtml in the Home folder under Views. What do you think ViewBag is?
        <li> In the paragraph tag, add something like “This app is about books and how to put them out there.”
        <li> Notice the ViewBag.Title and ViewBag.Message. Let’s find out where these are set in the first place.
