@@ -44,7 +44,7 @@ corner.
 Cosmetics Over! Now for the real stuff! BTW, next class, we add a couple of images and jazz this up…
 
 # Task #2: Setup the model, to map to the database … everyone knows you have to have a database
-<ol>
+<ul>
 <li> Now right click on the Models folder(it’s empy initially) and choose add class
 <li> Call it Book.cs (what does cs stand for?)
 <li> Add attributes to the Book class, using prop tab tab(try it, it’s a shortcut) and then changing to 
@@ -103,18 +103,18 @@ Source=(LocalDb)\MSSQLLocalDB;AttachDbFilename=|DataDirectory|\aspnet-BookRecomm
 Security=True"
  providerName="System.Data.SqlClient" />
  </connectionStrings>
-
+</ul>
 OK, got the cosmetic stuff done, got the basis for the DB set up, moving on …
 
 
 # Task #3: The Controller, the logic for joining the data with the page the user sees
-<ol>
+<ul>
 <li> Right click on the Controllers folder, and add a controller called BooksRecommenderController. 
 Take the MVC 5 Controller Empty option.
-<ol>
+<ul>
     <li>You should see a file called BooksRecommenderController.cs in the Controllers folder
     <li>You should also glance at the Views folder and see that there is a new folder called 
-</ol>
+</ul>
 BooksRecommender
 <li> Check the Views folder, you should see a new folder called Books, currently empty.
 <li> Now run the app and type in BooksRecommender after the stuff in the URL – it should result in 
@@ -189,12 +189,12 @@ You may have to bring in the BooksRecommenderDbContext, use Alt & Enter or Ctrl 
 the appropriate Using. What does Using do?
 
 <li> Now run the project again and this time there should not be a problem.
-<ol>
+</ul>
 
 # Task #4 : The Create View & Controller
 
 Now add the Create view and the Create controller methods.
-<ol>
+<ul>
 <li> Start with the create view, to accept values and to save values.
 <li> This means we need a GET Controller method and a Post controller method, and a user View 
 page for creating a new Book recommendation.
@@ -233,7 +233,7 @@ Now we want to save the content when an item is added, so we need a POST request
 </pre>
 </p>
 <li> Run the project, go to Create and add a book recommendation
-</ol>
+</ul>
 
 # Task #5: Buttons and Links!
 <ul>
