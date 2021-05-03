@@ -262,7 +262,8 @@ and replace with
 </pre>
 What do you think this does?
 </ul>
-# Task #6 : Over To You! Finish Off The Details, Edit and Delete
+
+<h1>Task #6 : Over To You! Finish Off The Details, Edit and Delete</h1>
 <ul>
 <li>Add a view for details, by choosing the Model
 <li>Add controllers for details:
