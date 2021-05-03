@@ -126,17 +126,20 @@ Do you know the name of any landing page?) and take the empty template
 <li> Now let’s add the details for all Books objects
  We use some Razor syntax to bring in the type of data
 <pre>
- @model IEnumerable<BooksRecommender.Models.Book>
+ @model IEnumerable&lt;BooksRecommender.Models.Book&gt;
 </pre>
 <li> Add a link to create Book objects. Can you guess what an ActionLink is?
-<li> Run the project and click the Create link
 <p>
  @Html.ActionLink("Create New", "Create")
  </p>
+<li> Run the project and click the Create link
+
  Now what happens when we go to the Create page? Not found!
 <li> We have to modify this by adding a new view and a controller for that view, just as was required 
 for the Index view (home view, landing page)
 <li> Ok, now let’s add some additional actions to take on the items in the list of Books
+<p>Helper methods DisplayNameFor and DisplayFor embed the title of the attribute and the value of the attribute respectively. The model is the data passed in to the view.</p>
+<p>To turn this into the standard CRUD project, we add the 'Edit, Details and Delete', we already have the Create. Notice that an item id is being passed to these operations.</p>
 <pre>
 &lt;h2&gt;Books&lt;/h2&gt;
 &lt;table&gt;
