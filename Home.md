@@ -67,8 +67,7 @@ public class Book<br>
  public class BooksRecommenderDbContext : DbContext {
  }
 </pre>
-    <li> The DbContext bit may have a red squiggly underneath, which you can fix with Visual Studio’s help – use alt and enter, or ctrl and dot, and select 
-the alt and enter, or ctrl and dot, and select the ‘Install Entity 
+    <li> The DbContext bit may have a red squiggly underneath, which you can fix with Visual Studio’s help – use alt and enter, or ctrl and dot, and select the ‘Install Entity 
 Framework’ or ‘Using entity framework’, whichever comes up. 
     <li> Do you know what entity framework is?
     <li> Now give this class an attribute, a fillable collection of objects from the database
