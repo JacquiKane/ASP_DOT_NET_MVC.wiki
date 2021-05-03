@@ -258,9 +258,10 @@ With
 </pre>
 and replace with 
 <pre>
-&lt;a class="btn btn-default"
-              @Html.ActionLink("See The Books", "Index", "BooksRecommender")&gt;&raquo;&lt;/a&gt;
+
+        <p>@Html.ActionLink("See The Books", "Index", "Books", null, new { @class = "btn btn-primary"})</p>
 </pre>
+What do you think this does?
 </ul>
 # Task #6 : Over To You! Finish Off The Details, Edit and Delete
 <ul>
@@ -349,13 +350,14 @@ one for Get the other for POST.
 
 Congratulations on building your ASP.NET MVC Solution!
 
-
+<p>
 Note:
-For button links:
- <p><a class="btn btn-default" @Html.ActionLink("The text", "Index", "The name of 
-the controller")>&raquo;</a></p>
- <p>
+<ul>
+<li>For links:
+@Html.ActionLink("The text", "Index", "The name of the controller")
+<li>For Button Links, pass in the button class as an instance:
  @Html.ActionLink("Check Things",
  "Index", "Name of the controller",
 null,
 new { @class = "btn btn-primary btn-large" })
+</ul>
