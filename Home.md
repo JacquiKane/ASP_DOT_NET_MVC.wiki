@@ -217,12 +217,7 @@ View for Create.
 </pre>
 <li> How do we get the stuff entered to be added as a database entry? We do a POST, with the data. 
 What’s a POST?
-<pre>
- public ActionResult Create()
- {
- return View();
- }
-</pre>
+<p>
 Now we want to save the content when an item is added, so we need a POST request
 <pre>
 [HttpPost]
@@ -236,6 +231,7 @@ Now we want to save the content when an item is added, so we need a POST request
  return View();
  }
 </pre>
+</p>
 <li> Run the project, go to Create and add a book recommendation
 </ol>
 
