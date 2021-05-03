@@ -82,7 +82,7 @@ namespace BooksRecommender.Models
  public string Description { get; set; }
  }
  public class BooksRecommenderDbContext : DbContext {
- public DbSet<Book> Books { get; set; }
+ public DbSet&lt;Book&gt; Books { get; set; }
  }
 }
 </pre>
