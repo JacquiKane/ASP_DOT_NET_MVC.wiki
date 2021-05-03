@@ -18,11 +18,11 @@ authentication, and then click Create
 <li> View the folders in Solution Explorer. Open them up if you don’t remember what they store.
 <li> Now run the project, click the IIS Express link
 <li> This is the standard material, doesn’t look like a BookReccommender, so 
-<ol>
+<ul>
       <li> Open the Views folder, and then the Home folder
       <li> See the .cshtlm files? What do you think .cshtml stands for?
       <li> Open index.cshtml (this is the one for that first page, you’ll see) 
-</ol>
+</ul>
 <li> change the level one heading title in the jumbotron, change the paragraph in the jumbotron, change the level 2 heading tag, make a 
 couple of simple changes
 <li> Run the project again, this times you should see the changes.
