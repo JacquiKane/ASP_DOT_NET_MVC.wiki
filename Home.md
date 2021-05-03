@@ -40,7 +40,7 @@ couple of simple changes
 <li> Change the application name in Views\Shared\_Layout.cshtml. Look for Application name, and 
 change this to Books Recommender. Run the project again and see the change in the top left 
 corner.
-</ol>
+</ul>
 Cosmetics Over! Now for the real stuff! BTW, next class, we add a couple of images and jazz this up…
 
 # Task #2: Setup the model, to map to the database … everyone knows you have to have a database
