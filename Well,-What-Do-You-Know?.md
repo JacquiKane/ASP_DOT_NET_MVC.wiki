@@ -58,7 +58,7 @@ Perfectly legal to help your memory by accessing and using the information in yo
 # After Task #6:
 <ul>
 <li>If you were explaining how to set up this project, how would you summarize what you did?
-<li>What does <em>separation of concerns</em> mean?
+<li>What does <em>separation of concerns</em> mean? Can you give an example?
 <li>Do you think having all these templates is helpful?(be honest)
 <li> What's your take on the complexity of this solution?
 </ul>
