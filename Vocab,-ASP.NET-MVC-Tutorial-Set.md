@@ -122,7 +122,7 @@
         </tr>
         <tr>
             <td>HttpStatusCodeResult</td>
-            <td>Returns an ActionResultwith specific HTTP response status code and description</td>
+            <td>Returns an ActionResult with specific HTTP response status code and description</td>
         </tr>
         <tr>
             <td>HttpNotFound()</td>
