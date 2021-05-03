@@ -49,16 +49,16 @@ Cosmetics Over! Now for the real stuff! BTW, next class, we add a couple of imag
 <li> Call it Book.cs (what does cs stand for?)
 <li> Add attributes to the Book class, using prop tab tab(try it, it’s a shortcut) and then changing to 
 reflect the following:
-<pre>
-public class Book
- {
- public int ID { get; set; }
- public string Title { get; set; }
- public string Author { get; set; }
- public string Description { get; set; }
- }
-</pre>
 
+<br>
+public class Book<br>
+&nbsp; {<br>
+&nbsp; &nbsp;  public int ID { get; set; }<br>
+&nbsp; &nbsp;  public string Title { get; set; }<br>
+&nbsp; &nbsp;  public string Author { get; set; }<br>
+&nbsp; &nbsp;  public string Description { get; set; }<br>
+&nbsp;  }<br>
+<br>
     <li> Make sure there is an attribute int ID, and make sure it’s spelt ID. (Cos otherwise the DB powers will bite later on)
     <li> Can you guess what set and get do?
 
