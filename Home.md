@@ -169,21 +169,22 @@ for the Index view (home view, landing page)
 </pre>
 <li> Now when we run this we get a null pointer exception because the list of Books is not there yet
 <li> We need to modify the controller to return a list of Book objects.
-<li> Add an attribute above the Index method, and pass this into the View for Index
- namespace BookRecommender.Controllers
- {
- public class BooksRecommenderController : Controller
- {
- private BooksRecommenderDbContext _db = new BooksRecommenderDbContext();
- // GET: BooksRecommender
- public ActionResult Index()
- {
- return View(_db.Books.ToList());
- }
+<li> Add an attribute above the Index method, and pass this into the View for Index.
+<br>
+&nbsp; namespace BookRecommender.Controllers<br>
+&nbsp; {<br>
+&nbsp; public class BooksRecommenderController : Controller<br>
+&nbsp; {<br>
+&nbsp;&nbsp; private BooksRecommenderDbContext _db = new BooksRecommenderDbContext();<br>
+&nbsp;&nbsp; // GET: BooksRecommender<br>
+&nbsp;&nbsp; public ActionResult Index()<br>
+&nbsp;&nbsp; {<br>
+&nbsp;&nbsp;&nbsp; return View(_db.Books.ToList());<br>
+&nbsp;&nbsp;&nbsp; }<br>
 
-
- }
- }
+<br>
+&nbsp;&nbsp; }<br>
+&nbsp; }<br>
 You may have to bring in the BooksRecommenderDbContext, use Alt & Enter or Ctrl and dot and choose 
 the appropriate Using. What does Using do?
 
