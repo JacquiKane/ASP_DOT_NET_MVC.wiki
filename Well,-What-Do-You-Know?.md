@@ -28,9 +28,9 @@ Perfectly legal to help your memory by accessing and using the information in yo
 <li> How is a Model relevant to storing the data in this project?
 <li>  Where would you find the DbContext string? What's the purpose?
 <li> What's a DbSet? Why are we using one?
+
 </ul>
 
-What's the purpose of the Http attributes? You know, the ones that appear in square brackets like this - [HttpPost]
 
 # After Task #3:
 <ul>
@@ -58,4 +58,7 @@ What's the purpose of the Http attributes? You know, the ones that appear in squ
 # After Task #6:
 <ul>
 <li>If you were explaining how to set up this project, how would you summarize what you did?
+<li>What does <em>separation of concerns</em> mean?
+<li>Do you think having all these templates is helpful?(be honest)
+<li> What's your take on the complexity of this solution?
 </ul>
